@@ -1,0 +1,302 @@
+/* ===== Typography ===== */
+
+
+/* fonts */
+:root {
+  --font-family-base: Inter, sans-serif;
+  --font-size-h1: 48px;
+  --font-size-h2: 36px;
+  --font-size-h3: 28px;
+  --font-size-h4: 22px;
+  --font-size-body: 16px;
+
+  --font-weight-h1: 700;
+  --font-weight-h2: 700;
+  --font-weight-h3: 600;
+  --font-weight-h4: 600;
+  --font-weight-body: 400;
+
+  --font-style-h1: normal;
+  --font-style-h2: normal;
+  --font-style-h3: italic;
+  --font-style-h4: italic;
+  --font-style-body: normal;
+
+  --line-height-h1: 1.2;
+  --line-height-h2: 1.3;
+  --line-height-h3: 1.3;
+  --line-height-h4: 1.4;
+  --line-height-body: 1.5;
+}
+
+:root{
+  --font-family-logo: "Abhaya Libre", serif;
+  --font-size-h1: 48px;
+  --font-size-h2: 36px;
+  --font-size-h3: 24px;
+  --font-size-h4: 18px;
+  --font-size-body: 16px;
+
+  --font-weight-h1: 700;
+  --font-weight-h2: 500;
+  --font-weight-h3: 500;
+  --font-weight-h4: 500;
+  --font-weight-body: 500;
+
+  --font-style-h1: normal;
+  --font-style-h2: normal;
+  --font-style-h3: italic;
+  --font-style-h4: italic;
+  --font-style-body: normal;
+
+  --line-height-h1: 1.2;
+  --line-height-h2: 1.3;
+  --line-height-h3: 1.3;
+  --line-height-h4: 1.4;
+  --line-height-body: 1.5;
+
+
+}
+
+
+
+
+/* ===== Types of Text ===== */
+
+
+h1 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-h1);
+  font-style: var(--font-style-h1);
+  font-size: var(--font-size-h1);
+  line-height: var(--line-height-h1);
+  text-align: left;
+  color: var(--color-text-900);
+  padding: var(--spacing-10);
+}
+
+h2 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-h2);
+  font-style: var(--font-style-h2);
+  font-size: var(--font-size-h2);
+  line-height: var(--line-height-h2);
+  text-align: left;
+  color: var(--color-text-900);
+  padding: var(--spacing-10);
+}
+
+h3 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-h3);
+  font-style: var(--font-style-h3);
+  font-size: var(--font-size-h3);
+  line-height: var(--line-height-h3);
+  text-align: left;
+  color: var(--color-text-900);
+  padding: var(--spacing-10);
+}
+
+h4 {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-h4);
+  font-style: var(--font-style-h4);
+  font-size: var(--font-size-h4);
+  line-height: var(--line-height-h4);
+  text-align: left;
+  color: var(--color-text-900);
+  padding: var(--spacing-10);
+}
+
+
+
+/* Body Text (p) */
+p {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-body);
+  font-style: var(--font-style-body);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  text-align: left;
+  color: var(--color-text-900);
+  padding: var(--spacing-10) var(--spacing-12); /* vertical horizontal */
+}
+
+/* List Items */
+li {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-body);
+  font-style: var(--font-style-body);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  text-align: left;
+  color: var(--color-text-900);
+}
+
+ul {
+  list-style-position: inside;
+}
+
+
+
+
+/* ===== Color Palette ===== */
+
+:root {
+  --color-primary-900: #44958C;
+  --color-primary-500: #96C9C3;
+  --color-secondary-900: #55B021;
+  --color-secondary-500: #A1D484;
+  --color-tertiary-900: #FBB700;
+  --color-tertiary-500: #FBEBC0;
+  --color-background-200: #FAFAFA;
+  --color-text-900: #444444;
+  --color-accent-900: #E57E96;
+  --color-accent-500: #F4B7C5;
+}
+
+
+
+/* spacing */
+
+:root {
+  --spacing-2: 10px;
+  --spacing-4: 14px;
+  --spacing-6: 16px;
+  --spacing-8: 20px;
+  --spacing-10: 24px;
+  --spacing-12: 32px;
+  --spacing-16: 48px;
+  --spacing-20: 64px;
+}
+
+
+
+/* ========= Individual Component Styles ======== */
+
+.site-header {
+  background-color: var(--color-background-200);
+  color: var(--color-primary-900);
+  display: flex;
+  align-items: center; /* vertical alignment */
+  justify-content: space-between;
+  width: 100%;
+  padding: 15px 32px;
+  gap: 30px;
+}
+.logo {
+    width: 50px;
+    height: 50px;
+}
+
+.logo-area {
+  display: flex;
+  height: 50px;
+  flex-direction: row; /* not column */
+  justify-content: flex-start; /* everything left */
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-name {
+  font-family: var(--font-family-logo);
+  font-weight: var(--font-weight-h1);
+  font-style: var(--font-style-h1);
+  font-size: var(--font-size-h2);
+  line-height: var(--line-height-h1);
+  color: var(--color-text-900);
+}
+
+.main-nav ul li a {
+    font-family: var(--font-family-base);
+    font-weight: var(--font-weight-h1);
+    font-style: var(--font-style-h2);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-h2);
+    color: var(--color-primary-900);
+    text-decoration: none;
+      transition: all 0.3s ease;
+
+}
+
+.main-nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: auto;
+}
+.main-nav ul{
+  display: flex;
+  justify-content: flex-end; /* everything right */
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.login-btn {
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-h1);
+  font-size: var(--font-size-body);
+  color: var(--color-primary-900);
+  border: 2px solid var(--color-primary-900);
+  padding: 10px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: var(--color-primary-900);
+  color: white;
+}
+
+
+.info-card {
+    display: flex; /* even though they're in a grid, the card itself is a flex container */
+    width: 324px;
+    height: 152px;
+    padding: 19px 16px;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    border-radius: 1px;
+    border: 1px solid #E6E6E6;
+    background: #FFF;
+    
+}
+.info-card-title {
+    font-family: var(--font-family-base);
+    font-weight: var(--font-weight-h2);
+    font-style: var(--font-style-h2);
+    font-size: var(--font-size-h3);
+    line-height: var(--line-height-h2);
+    color: var(--color-primary-900);
+    text-align: center; /* no flex or grid because this is inside of the info card which is already a flex container */
+    width: fit-content;
+    height: fit-content;
+    padding: 19px 16px 12px;
+}
+
+.info-card-description {
+    font-family: var(--font-family-base);
+    font-weight: var(--font-weight-body);
+    font-style: var(--font-style-body);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-text-900);
+    text-align: center;
+    width: fit-content;
+    height: fit-content; /* idk if these fit content even do anything but that's how it sounds like it'd work after working in Figma */
+}
+.cards {
+    display: grid; /* only thing that says that they are in a grid. The rest is all flexed inside of the card itself */
+    grid-template-columns: repeat(6, 1fr); /* 6 columns of equal width */
+    gap: 20px;
+    padding: 20px;
+}
